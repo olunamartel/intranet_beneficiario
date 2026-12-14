@@ -2,6 +2,7 @@
 
 > Generado desde `prototipo/tools/spec.js` · no editar a mano (`node prototipo/tools/generate.js`).
 > Rutas del prototipo: `app.html#/módulo/pantalla`.
+> Prototipo: https://olunamartel.github.io/intranet_beneficiario/
 
 ## 1. Menú lateral (sidebar)
 
